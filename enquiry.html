@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquire | The Ordinary</title>
+    <meta name="description" content="Enquire about The Ordinary's products, consultations, volunteering or sponsorship opportunities. Tell us what you need and we'll point you to cost and availability.">
+    <link rel="canonical" href="https://www.theordinary-demo.com/enquiry.html">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="mordern-navbar">
+        <div class="brand">The Ordinary</div>
+        <nav>
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="gallery.html" class="nav-button">Gallery</a>
+            <a href="about.html" class="nav-button">About us</a>
+            <a href="FAQs.html" class="nav-button">FAQS</a>
+            <a href="enquiry.html" class="nav-button" aria-current="page">Enquire</a>
+            <a href="contact.html" class="nav-button">Contact us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div style="text-align: center;" class="fade-in-up">
+            <hr>
+            <h1>Make an Enquiry</h1>
+            <hr>
+            <p style="max-width: 700px; margin: 0 auto;">Interested in our products, a skin consultation, becoming a
+                volunteer, or sponsoring The Ordinary? Tell us a little about what you need and we'll get back to you
+                with cost, availability, or next steps.</p>
+        </div>
+
+        <section style="text-align:center;">
+            <form id="enquiryForm" class="form-wrapper" action="https://example.com" method="POST" novalidate>
+                <div>
+                    <label for="enquiryName">Name:</label>
+                    <input type="text" id="enquiryName" name="name" required>
+                </div>
+
+                <div>
+                    <label for="enquiryEmail">Email:</label>
+                    <input type="email" id="enquiryEmail" name="email" required>
+                </div>
+
+                <div>
+                    <label for="enquiryType">What is your enquiry about?</label>
+                    <select id="enquiryType" name="type" required>
+                        <option value="">Please choose one</option>
+                        <option value="product">A product</option>
+                        <option value="service">A skin consultation service</option>
+                        <option value="volunteer">Becoming a volunteer</option>
+                        <option value="sponsor">Becoming a sponsor</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="enquiryDetails">Tell us more:</label>
+                    <textarea id="enquiryDetails" name="details" required></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+
+                <div id="enquiryFormResponse" class="form-response" role="status"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer style="text-align: center;">
+        <hr>
+        <p>&copy; Copyrights The Ordinary</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Ordinary</title>
+    <meta name="description" content="Get in touch with The Ordinary. Find our location on the map, send us a message, or check answers to common questions about contacting us.">
+    <link rel="canonical" href="https://www.theordinary-demo.com/contact.html">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+    <header class="mordern-navbar">
+        <div class="brand">The Ordinary</div>
+        <nav>
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="gallery.html" class="nav-button">Gallery</a>
+            <a href="about.html" class="nav-button">About us</a>
+            <a href="FAQs.html" class="nav-button">FAQS</a>
+            <a href="enquiry.html" class="nav-button">Enquire</a>
+            <a href="contact.html" class="nav-button" aria-current="page">Contact us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div style="text-align: center;" class="fade-in-up">
+            <h1>Contact Us</h1>
+        </div>
+
+        <section style="text-align: center;">
+            <img src="images/lemons.jpg" width="600" height="600" alt="Fresh lemons, a source of vitamin C used in our formulas">
+
+            <h3>Contact</h3>
+            <p>TheOrdinary@skin.com</p>
+            <p>Based in USA; Florida</p>
+        </section>
+
+        <section style="text-align: center;">
+            <h2>Find Us</h2>
+            <div id="contact-map" role="application" aria-label="Map showing our location in Florida, USA"></div>
+        </section>
+
+        <br>
+
+        <section style="text-align: center;">
+            <h2>Our Socials</h2>
+            <p>TikTok: @The_Ordinary</p>
+            <p>Instagram: @The_Ordinary_Skin</p>
+            <p>Google: The Ordinary Skincare</p>
+        </section>
+
+        <br>
+
+        <section style="text-align: center;">
+            <h2>Enquiries</h2>
+            <p>For product, service, sponsorship or volunteer enquiries, please visit our <a href="enquiry.html">Enquiry page</a>. For general questions, use the form below.</p>
+
+            <form id="contactForm" class="form-wrapper" action="https://example.com" method="POST" novalidate>
+                <div>
+                    <label for="userName">Name:</label>
+                    <input type="text" id="userName" name="name" required>
+                </div>
+
+                <div>
+                    <label for="userEmail">Email:</label>
+                    <input type="email" id="userEmail" name="email" required>
+                </div>
+
+                <div>
+                    <label for="userPhone">Phone (optional):</label>
+                    <input type="tel" id="userPhone" name="phone">
+                </div>
+
+                <div>
+                    <label for="userMessage">Message:</label>
+                    <textarea id="userMessage" name="message" required></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+
+                <div id="contactFormResponse" class="form-response" role="status"></div>
+            </form>
+        </section>
+
+        <br>
+
+        <section>
+            <h2 style="text-align: center;">Helpful Resources &amp; Frequently Asked Questions</h2>
+
+            <div class="accordion reveal">
+                <div class="accordion-item">
+                    <button class="accordion-header">Is submitted form text encrypted safely?</button>
+                    <div class="accordion-body">
+                        <p>Yes. All form submissions travel over a secure connection, and we never share your details with third parties. See our
+                            <button type="button" class="open-modal-btn" style="padding: 2px 10px; font-size: 0.9em;">privacy note</button> for more.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">How quickly will I get a reply?</button>
+                    <div class="accordion-body">
+                        <p>We aim to respond to all messages within 1&ndash;2 business days.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Privacy info modal -->
+    <div class="modal">
+        <div class="modal-content">
+            <button class="close-modal-btn" aria-label="Close">&times;</button>
+            <h3>Your Privacy</h3>
+            <p>Information submitted through our forms is used only to respond to your enquiry. We do not sell or share your personal details with third parties.</p>
+        </div>
+    </div>
+
+    <footer style="text-align: center;">
+        <hr>
+        <p>&copy; Copyrights The Ordinary</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
